@@ -80,36 +80,19 @@ project/
 
 ## Credits
 
-<br/>
-
-
-<div style="display: flex; flex-direction: row; gap: 40px; align-items: center;">
-
 <img src="./assets/xalaren.png" width="80" alt="xalaren">
 
 ### Icons created by [xalaren](https://github.com/xalaren)
-
-</div>
-
 <br/>
-
-<div style="display: flex; flex-direction: row; gap: 40px; align-items: center;">
 
 <img src="./assets/figma.svg" width="80" alt="Figma">
 
 ### Design was made in [Figma](https://www.figma.com/)
-
-</div>
-
 <br/>
-
-<div style="display: flex; flex-direction: row; gap: 40px; align-items: center;">
 
 <img src="./assets/icomoon.png" width="80" alt="Icomoon">
 
 ### Generating icon fonts and styles was provided by [Icomoon](https://icomoon.io/)
-
-</div>
 
 
 

@@ -36,7 +36,7 @@ file for editing or creating your own icons in the same style.
 <br/>
 
 ### Support for use in development 
-Dreamy icons provides a [**CSS**](./css/style.css) styles file ready to use in your frontend projects.
+Dreamy icons provides a [**CSS**](./css/dreamy.css) styles file ready to use in your frontend projects.
 
 <br/>
 
@@ -49,7 +49,7 @@ You can use ready-made vector or raster .png image files from the respective dir
 
 For frontend development you can use icon fonts with ready-made `.css` stylesheet:
 
-1. Put [styles.css](./css/style.css) at your project directory. For example:
+1. Put [dreamy.css](./css/dreamy.css) at your project directory. For example:
 
 ```
 project/
